@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Muneer 👋
 
-<!--
-**muneer-ahamad/muneer-ahamad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year ECE student at VIT-AP University, graduating 2026.
+I build things at the intersection of frontend engineering, data, and AI.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Pipeline builder with React Flow + FastAPI (for VectorShift)
+- BER Simulator — studying noise across modulation schemes (BPSK, QPSK, QAM)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+TypeScript · React · Python · FastAPI · Power BI · SQL
+
+## Let's connect
+[LinkedIn](https://linkedin.com/in/muneer-ahamad-450956251)
