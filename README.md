@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/muneer-ahamad450956251">
+  <a href="www.linkedin.com/in/muneer-ahamad-450956251">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:muneer.d007@gmail.com">
@@ -154,9 +154,9 @@ learning.
 
 **Connect with me**
 
-[LinkedIn](https://linkedin.com/in/muneer-ahamad450956251) ·
+[LinkedIn](www.linkedin.com/in/muneer-ahamad-450956251) ·
 [Email](mailto:muneer.d007@gmail.com) ·
-[Portfolio](https://muneer-ahamad.github.io)
+[Portfolio](https://muneer-ahamad.github.io/portfolio)
 
 ---
 
